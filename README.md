@@ -246,3 +246,9 @@ Googleスプレッドシートでは、eDPIをメモしてヒストグラムを�
 - 学んだ範囲でMVPを作る：Rails、PostgreSQL、Docker、has_secure_passwordはRUNTEQで触れているため、作業時間の見積もりを立てやすい。まだ使ったことがないChart.jsとStimulusは、本リリースに回す
 - いちばん不安な「よく使っている範囲」と小数点の計算を、最初に小さく作る：まずモデルだけを作り、いくつかの例の数字で動かして結果を確認する。そのあとで画面につなぐ
 - Issueで作業を小さく分ける：1つのIssueを半日〜1日で終わる大きさにして、見積もりと実際の時間を比べる。遅れに早く気づけるようにし、間に合わないときは本リリースの機能から削る
+
+---
+
+# 11. 画面遷移図
+
+https://www.figma.com/design/MJHOC6cul0cQIhO40cRXC1/eDPI-log-%E7%94%BB%E9%9D%A2%E9%81%B7%E7%A7%BB%E5%9B%B3?node-id=0-1&t=Jft57YsCBKHWC1O5-1
